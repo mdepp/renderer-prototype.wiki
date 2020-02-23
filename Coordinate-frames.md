@@ -11,4 +11,4 @@ Specific frames
   - *view space*: points are transformed from world space to view space by the camera pose transform.
   - *clip space*: The perspective transforms brings points in view space to this space. OpenGL uses this for clipping but I'm not doing that yet.
   - *ndc space*: NDC (normalized device coordinates) space, the first 2D space, results from transforming the homogenous clip-space coordinate to 3D (by performing the perspective divide) and dropping the z-coordinate.
-  - *window space*: the coordinates of individual pixels. 
+  - *window space*: the coordinates of individual pixels. This is ndc space scaled and translated to fit the current window.
